@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeekHub SPA</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com"crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <div class="logo">
+
+            <h1>🎮 GeekHub</h1>
+
+            <p>
+                Biblioteca Geek Personal
+            </p>
+
+        </div>
+
+        <div class="search">
+
+            <input
+                type="text"
+                id="search"
+                placeholder="Buscar contenido..."
+            >
+
+            <button id="searchButton">
+
+                Buscar
+
+            </button>
+
+        </div>
+
+    </header>
+
+    <nav>
+
+        <ul>
+
+            <li>
+
+                <a
+                    href="#"
+                    class="active"
+                    data-category="Todos"
+                >
+
+                    Inicio
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="#"
+                    data-category="Videojuegos"
+                >
+
+                    🎮 Videojuegos
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="#"
+                    data-category="Anime"
+                >
+
+                    🌸 Anime
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="#"
+                    data-category="Películas"
+                >
+
+                    🎬 Películas
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="#"
+                    data-category="Series"
+                >
+
+                    📺 Series
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <a
+                    href="#"
+                    data-category="Libros"
+                >
+
+                    📚 Libros
+
+                </a>
+
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <main>
+
+        <aside>
+
+            <h2>
+
+                Categorías
+
+            </h2>
+
+            <ul class="menu">
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Todos"
+                    >
+
+                        🏠 Inicio
+
+                    </button>
+
+                </li>
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Videojuegos"
+                    >
+
+                        🎮 Videojuegos
+
+                    </button>
+
+                </li>
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Anime"
+                    >
+
+                        🌸 Anime
+
+                    </button>
+
+                </li>
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Películas"
+                    >
+
+                        🎬 Películas
+
+                    </button>
+
+                </li>
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Series"
+                    >
+
+                        📺 Series
+
+                    </button>
+
+                </li>
+
+                <li>
+
+                    <button
+                        class="categoryButton"
+                        data-category="Libros"
+                    >
+
+                        📚 Libros
+
+                    </button>
+
+                </li>
+
+            </ul>
+
+            <hr>
+
+            <h3>
+
+                Ordenar
+
+            </h3>
+
+            <button id="sortAZ">
+
+                A → Z
+
+            </button>
+
+            <button id="sortRating">
+
+                ⭐ Mejor Calificación
+
+            </button>
+
+            <hr>
+
+            <h3>
+
+                Estadísticas
+
+            </h3>
+
+            <p>
+
+                Total de elementos
+
+            </p>
+
+            <h2 id="totalItems">
+
+                0
+
+            </h2>
+
+        </aside>
+
+        <section class="content">
+
+            <div class="sectionTitle">
+
+                <h2>
+
+                    Biblioteca
+
+                </h2>
+
+            </div>
+
+            <div id="cardsContainer">
+
+                <!-- JavaScript -->
+
+            </div>
+
+        </section>
+
+        <aside class="details">
+
+            <div id="detailsContainer">
+
+                <img
+                    src="https://placehold.co/350x450?text=GeekHub"
+                    alt="Contenido"
+                >
+
+                <h2>
+
+                    Bienvenido
+
+                </h2>
+
+                <p>
+
+                    Selecciona cualquier elemento para visualizar toda su información.
+
+                </p>
+
+                <hr>
+
+                <h3>
+
+                    Información
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        Categoría
+
+                    </li>
+
+                    <li>
+
+                        Año
+
+                    </li>
+
+                    <li>
+
+                        Empresa
+
+                    </li>
+
+                    <li>
+
+                        Calificación
+
+                    </li>
+
+                </ul>
+
+                <hr>
+
+                <h3>
+
+                    Enlaces
+
+                </h3>
+
+                <ul>
+
+                    <li>
+
+                        Sitio Oficial
+
+                    </li>
+
+                    <li>
+
+                        Wikipedia
+
+                    </li>
+
+                    <li>
+
+                        Trailer
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <footer>
+
+        <p>
+
+            GeekHub SPA
+
+        </p>
+
+        <p>
+
+            Proyecto Integrador #3
+
+        </p>
+
+        <p>
+
+            HTML • CSS • JavaScript
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
